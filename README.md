@@ -64,23 +64,78 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TYSON 2.0 is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+TYSON 2.0 is Mike Tyson's cannabis brand, branded "Worldwide Smoke" on its own site. It sells a lineup of cannabis products including Mike Bites and Night Bites edibles, Dyna Mike, Weight Cutter and Round 12 pre-rolls through licensed dispensaries, with a store locator, a merch shop, and the Bite Club receipt-scanning loyalty program. It is listed on the Nasdaq Private Market secondary venue. No public developer API or developer portal was found on its site.
 
-**Areas:** Company
+**Areas:** Company · Cannabis · Consumer Products · Edibles · Retail · Loyalty Program
 
 ## TYSON 2.0 on APIs.io
 
 Everything profiled for TYSON 2.0 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tyson-2-0/](https://apis.io/providers/tyson-2-0/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TYSON 2.0 Domain Security](https://apis.io/security/tyson-2-0/tyson-2-0-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://www.tyson20.com/)
+- [Privacy policy](https://www.tyson20.com/privacy.html)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/tyson-2-0/](https://apis.io/providers/tyson-2-0/).
+**Kin Score 4.8** — minimal · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 8.5 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tyson-2-0/](https://apis.io/providers/tyson-2-0/).
 
 ## How this profile is made
 
